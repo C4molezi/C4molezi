@@ -27,11 +27,6 @@ Interessado em transformar dados em conhecimento e desenvolver soluções comput
 - Gerência de Projetos de Software;
 - Análise Multivariada e Aprendizado Não-Supervisionado.
 
-### 📫 Contatos
-
-- **GitHub:** [https://github.com/C4molezi](https://github.com/C4molezi)
-- **LinkedIn:** [https://www.linkedin.com/in/gabriel-augusto-camolezi-a23b19341/](https://www.linkedin.com/in/gabriel-augusto-camolezi-a23b19341/)
-
 ---
 
 *Prudentia, Disciplina et Sapientia.*
