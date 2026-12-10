@@ -6,6 +6,12 @@ Interessado em transformar dados em conhecimento e desenvolver soluções comput
 
 ---
 
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=C4molezi&theme=dark)](https://git.io/streak-stats)
+
+</div>
+
 ### 🎓 Formação
 
 - Bacharelado em Ciência de Dados e Inteligência Artificial — Universidade Federal de Santa Maria (UFSM).
